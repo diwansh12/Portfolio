@@ -323,14 +323,14 @@ export default function Index() {
                     Production
                   </div>
                   <div className="absolute top-4 left-4 bg-blue-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">
-                    HTML/CSS/JS
+                    REACT/TYPESCRIPT/TAILWINDCSS
                   </div>
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
                   <Button 
                     size="sm" 
                     className="bg-white text-primary hover:bg-white/90 font-bold shadow-xl"
-                    onClick={() => window.open('https://my-portfolio-rho-sage-78.vercel.app/', '_blank')}
+                    onClick={() => window.open('https://portfolio-9zc1.vercel.app', '_blank')}
                   >
                     <ExternalLink className="w-4 h-4 mr-2" />
                     Live Demo
@@ -366,9 +366,9 @@ export default function Index() {
                 </div>
 
                 <div className="flex flex-wrap gap-3 mb-6">
-                  <Badge className="bg-orange-100 text-orange-800 border-orange-200 px-3 py-2 font-semibold">HTML5</Badge>
-                  <Badge className="bg-blue-100 text-blue-800 border-blue-200 px-3 py-2 font-semibold">CSS3</Badge>
-                  <Badge className="bg-yellow-100 text-yellow-800 border-yellow-200 px-3 py-2 font-semibold">JavaScript</Badge>
+                  <Badge className="bg-orange-100 text-orange-800 border-orange-200 px-3 py-2 font-semibold">REACT</Badge>
+                  <Badge className="bg-blue-100 text-blue-800 border-blue-200 px-3 py-2 font-semibold">TYPESCRIPT</Badge>
+                  <Badge className="bg-yellow-100 text-yellow-800 border-yellow-200 px-3 py-2 font-semibold">TAILWINDCSS</Badge>
                   <Badge className="bg-purple-100 text-purple-800 border-purple-200 px-3 py-2 font-semibold">UI/UX</Badge>
                 </div>
 
@@ -376,10 +376,6 @@ export default function Index() {
                   <div className="flex items-center gap-3 text-slate-600">
                     <Zap className="w-5 h-5 text-emerald-500" />
                     <span className="font-medium">Advanced CSS animations and responsive design</span>
-                  </div>
-                  <div className="flex items-center gap-3 text-slate-600">
-                    <Server className="w-5 h-5 text-blue-500" />
-                    <span className="font-medium">Dark/Light mode with smooth transitions</span>
                   </div>
                   <div className="flex items-center gap-3 text-slate-600">
                     <Award className="w-5 h-5 text-purple-500" />
