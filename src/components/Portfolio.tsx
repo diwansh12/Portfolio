@@ -134,7 +134,7 @@ export default function Index() {
                     <div className="text-sm text-slate-600 font-semibold">Uptime Achieved</div>
                   </div>
                   <div className="text-center p-6 bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/20 hover:shadow-xl transition-all duration-300 hover:scale-105">
-                    <div className="text-3xl font-black text-slate-900 mb-2">3+</div>
+                    <div className="text-3xl font-black text-slate-900 mb-2">2+</div>
                     <div className="text-sm text-slate-600 font-semibold">Years Experience</div>
                   </div>
                 </div>
@@ -193,7 +193,7 @@ export default function Index() {
                           </div>
                           <div>
                             <h3 className="font-bold text-lg">Diwansh Sood</h3>
-                            <p className="text-sm text-slate-300">Senior Full-Stack Engineer</p>
+                            <p className="text-sm text-slate-300">Full-Stack Engineer</p>
                           </div>
                         </div>
                         <div className="w-3 h-3 bg-emerald-400 rounded-full animate-pulse shadow-lg"></div>
@@ -653,7 +653,7 @@ export default function Index() {
                   About Me
                 </h2>
                 <p className="text-2xl text-slate-600 leading-relaxed mb-8 font-medium">
-                  I'm a passionate full-stack developer with <span className="text-primary font-bold bg-primary/10 px-2 py-1 rounded-md">3+ years of experience</span> creating digital solutions that drive business growth. My journey began with a Computer Science degree, and I've since specialized in building scalable web applications.
+                  I'm a passionate full-stack developer with <span className="text-primary font-bold bg-primary/10 px-2 py-1 rounded-md">2+ years of experience</span> creating digital solutions that drive business growth. My journey began with a Information technology degree, and I've since specialized in building scalable web applications.
                 </p>
                 <p className="text-xl text-slate-600 leading-relaxed font-medium">
                   I thrive on tackling complex challenges and turning ideas into functional, user-friendly applications. Always exploring new technologies and best practices to stay current with industry trends.
@@ -690,7 +690,7 @@ export default function Index() {
             <div className="space-y-10">
               <div className="grid grid-cols-2 gap-8">
                 <Card className="p-8 text-center bg-gradient-to-br from-primary/5 to-primary/10 border-primary/20 hover:shadow-xl transition-all duration-300 rounded-2xl">
-                  <div className="text-4xl font-black text-primary mb-3">3+</div>
+                  <div className="text-4xl font-black text-primary mb-3">2+</div>
                   <div className="text-lg text-slate-600 font-semibold">Years Experience</div>
                 </Card>
                 <Card className="p-8 text-center bg-gradient-to-br from-emerald-500/5 to-emerald-500/10 border-emerald-500/20 hover:shadow-xl transition-all duration-300 rounded-2xl">
@@ -719,7 +719,7 @@ export default function Index() {
                   </div>
                   <div className="flex justify-between">
                     <span className="text-slate-600 font-medium">Education</span>
-                    <span className="font-bold">Computer Science</span>
+                    <span className="font-bold">Information technology</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-slate-600 font-medium">Focus</span>
@@ -764,7 +764,7 @@ export default function Index() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
                   <div className="absolute bottom-8 left-8 text-white">
                     <h3 className="text-3xl font-black mb-3">Diwansh Sood</h3>
-                    <p className="text-xl opacity-90 font-semibold">Senior Full-Stack Engineer</p>
+                    <p className="text-xl opacity-90 font-semibold">Full-Stack Engineer</p>
                     <div className="flex items-center gap-3 mt-3">
                       <div className="w-3 h-3 bg-emerald-400 rounded-full animate-pulse"></div>
                       <span className="text-lg font-medium">Available for opportunities</span>
@@ -803,7 +803,7 @@ export default function Index() {
                   </div>
                   <div className="flex justify-between">
                     <span className="text-slate-600 font-medium">Experience</span>
-                    <span className="font-bold">3+ Years</span>
+                    <span className="font-bold">2+ Years</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-slate-600 font-medium">Focus</span>
@@ -811,7 +811,7 @@ export default function Index() {
                   </div>
                   <div className="flex justify-between">
                     <span className="text-slate-600 font-medium">Team Size Led</span>
-                    <span className="font-bold">3-5 Engineers</span>
+                    <span className="font-bold">3 Engineers</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-slate-600 font-medium">Availability</span>
